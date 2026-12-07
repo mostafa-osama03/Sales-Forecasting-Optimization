@@ -189,9 +189,6 @@ Note: the notebook paths were written for Google Colab (`/content/...`). Update 
 
 ## Authors
 
-- **[Your Name]** — add your name and links here
-- Supervisor: add name here
+- mostafa osama — add your name and links here
+- Supervisor: ahmed mostafa
 
-## License
-
-Add a license (for example MIT) before sharing the project publicly.
