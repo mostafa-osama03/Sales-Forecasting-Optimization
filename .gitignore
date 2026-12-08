@@ -7,3 +7,4 @@ anaconda-project.yml
 
 # Ignore local database files
 *.db
+.env
